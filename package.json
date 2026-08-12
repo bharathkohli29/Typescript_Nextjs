@@ -1,0 +1,31 @@
+{
+  "name": "typescript-nextjs-v54",
+  "version": "1.0.0",
+  "description": "Next.js Monolithic Application with TypeScript 5.4.5 and 19 connected tools",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:project": "vitest run --config Tools/vitest/vitest.config.ts",
+    "test:tools": "node Tools/run-tool-checks.cjs",
+    "validate": "npm run typecheck && npm run build && npm run test:project && npm run test:tools"
+  },
+  "dependencies": {
+    "next": "14.2.24",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "fast-check": "^3.15.0",
+    "ts-morph": "^22.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "5.4.5",
+    "vitest": "^1.4.0"
+  }
+}

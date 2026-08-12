@@ -1,0 +1,4 @@
+{
+  "entry": ["app/layout.tsx", "app/page.tsx"],
+  "project": ["app/**/*.{ts,tsx}", "src/**/*.{ts,tsx}", "Tools/**/*.ts"]
+}
